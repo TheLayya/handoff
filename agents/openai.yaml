@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-Session Handover"
+  short_description: "Maintain evidence-based project handovers across coding sessions"
+  default_prompt: "Use $cross-session-handover to inspect, update, and validate cross-session project continuity."
